@@ -1,79 +1,54 @@
 {
  "noticias_co": [
   {
-   "titulo": "Estados Unidos entregará tecnología antidrones a Colombia tr",
-   "fuente": "Diario del Sur",
-   "fecha": "12 dic",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3hMRlBKcERLNnJZR0x2THVaRzBhRGxUQVNEY0FteW4wSkVNaExWVnBiZmZDcjA3VzZJUFlBUGk2XzFWbk9RSGNCTllieDVZMHAzbm1CMF85REZzY1RpY2JUcEoyaWxBUHprZDV6Qm55VnNmbjZrajhsS1NtM2RBQVFUQjRZVVBRWTUxXzlKQUU1OU5pN0s4SjJoZ2xoS2hjXzVJUTBCQ3dKeVNsaU1QNnBuS1ZQcW8?oc=5"
+   "titulo": "De la Espriella anuncia llegada de helicópteros Black Hawk desde EE. UU. y asegura…",
+   "fuente": "NTN24",
+   "fecha": "13 dic",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaDdRMnlqSk9sc0U5NlZOdkZoWm03dXVSWUo0ODc5YTY3bDFBZVNuX2hEM0NMU1pQZnRHRkhwenkzU04yWVBybERwNTEzZ0Joa0FIOFZjTk9ENXdrN0M0ZmlLX2hJdFRLNTN2QzhDU3RlNDZrTjZxTDNidU1ITmpLRHI0OUwzY3A0Zzh0WnJsbF9ZTFprYnlib0VfN2VVZ3VvMGc3Vm5yMl9hZnJ1S2VmS3JzbV95OVBFa01qNGZIR3hkT0dCQldoRzZRYlMxeU5HeUxsYTdxUm9uOFBlbXh0eTNFdklfcF9yUDJ2T1FvejFQUTJmOUljRE9XOVNReW5Hamw3SnFjYXU1dGtSRjR0LVJNdGhjdy0zY2hLaHhhcEdzQksyenfSAaYCQVVfeXFMUG9qVWZYZ0lNMlZ2cVFPUW5ZZng4RnRfOGlad2pmVGFHdUpDbEhJRUNvcUlTazlNeFhnMWFqd1NKMW1fOHNZa09ycUpkenhFSWJjU29IZnV5WTYxVE1HNjRUUFNaV21tdHJibXNhUUZYT1lCbHJ6WVJpOW1OSXRtUjVnY1BiSU9yM3dPYlFKRGFPWE9vX1dCdk5KWFNjU25JUEY4SURFVVZlSTNFYXhGM2s4RW00TXJPR0ZKSW1jODZGVzlEeUs3YmVxTjdMeGdtTTNkNjdHUUlZeU4wTy11UUhNbTVTT0wxZXZKODJpZnpvU1pSX1d1NE1NeHYtdjB1YkdYQ2Y1UUpwbW1kempXb3BwVkJScG1qcEFlTTY1OVBiVHh4OGtR?oc=5"
   },
   {
-   "titulo": "MinDefensa se reúne en Washington con equipo antidrones de EE. UU.: cooperación sí, bases…",
-   "fuente": "IFM Noticias",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1N4aVdNVlNYMkhiZlZpYjVPWmtVVlpuYVo4akNkUE9YemFNOUNZQ1hhaGVPSV80bnBWWlhNaDYxME10cDJDYzhQUVFWNkxGb0k4TkRmNzFSVVFOS2xPS0NRa3gzWUVaU05OY0VTcDg5TDRpQjJkQjJNQko3ZW9DUGdFQ0tiRVJPVWlqX1JFLURHY3FKWUp5bVhweENpdVJXM1dNXzVvZVc2Y2JZY0JtMzhkcjI?oc=5"
+   "titulo": "Pedro Sánchez afirmó que dejó una inversión de $800.000 millones para el Escudo Antidrones…",
+   "fuente": "Infobae",
+   "fecha": "13 dic",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdWJCcldIaDduTVlkMjYyelc1Z2tjS2dBeHd6dWF0WDBDMEw4MnFPMC0xMndlQVNFZGZZRU8xUEgxWURVSUMxZm1EM09QOUdUYzZQRl9RM1BUZFhXTzBlQzdobWZVZjl4aEZaMjNWWi0wVGZ4bmgxbmkyaGVWYlR5eTZpXzV0N1dWaERqYnQxUVVQVzhjOTh0U0c1Z0h3bmM1VUhISC1nc0RtSkU5SXpZcFZVLWY2XzAzeWZCV09KTnZrdzIxZVh4aW40NFVzVFhKSE1rUmhPcE5DQjhKQklfeUU4UUcxZ2VrMk9INF9kc09FY1c5TThEdUdsaV9aQzZuNUhfSGFkSC1TRzliNVHSAagCQVVfeXFMTXg2Ry10bTduWFFwSFlkQ0k0cmtFMTd2Z1U2V29heFRudk5JTmdyTG03VnpDZllSV0hrWVlNTE51VFdKWVV3YUJHX1VWWENYWk9BRjF4QUlwN0Exa0xjQUxyVks1b2g0WFBWcE0tUEdDX2dXMGctTUFQUkJSU2lPWG5Xa1ZmX0xfSUdJSF9fYnJ0MXV2WGVFRDlDblhOaTUwX3d4S3FuczQ3TXZzV0UzYmRGSUEzVGNNZHVZVTJ3UzJhS3JTZUtuczB2S2R5Ul9heHowSFREaHNuUmY3WWt3TVMzQ2pSQm51V3ZZYWZobEczM0pqNEM5eDgtM1dURmZxVk9xT0phWU0wY3hJM2NoUVB0NWNOS0J0VlB0eVp4ZUxyWDR5aG54LVE?oc=5"
   },
   {
-   "titulo": "Escudos antidrones en aeropuertos: tecnología para blindar el espacio aéreo",
-   "fuente": "HSB Noticias",
+   "titulo": "Casi la mitad de las bases militares de Colombia carecen de sistemas antidrones",
+   "fuente": "El Cronista",
    "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkxhanZUYjlPTVF1dzZFTnNIckdHTWV1NUIyWDRUYTliNlZ5dkxwalBsZEJraXpKaVVaTEJoVlFqYVFrU2t6TkhHb1lRdjJhWVhydzlNTC1xekFMTklUaU5lb2Y0WEpTLV9JdE1VeHB2NnI1WnNDVkFhR1ZQdEtMWGtyZHZza0xQOFVUaVREM0VaLXQwRWdhS25LUmF1VzJlSmlPZEV3M193Y3M?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3J2ZjRjdXZqcDRUcjRMaXRkYThRNTAzMVFQVFdFMHZQOXBGUG1ybGtYVzdYM2FGbjF0UTZnLWZlUERKMWNkX2xCS0Jrbng2Tk5YUnlQSkNaT3RJVkpJTjBSdkNGc1UzRzVubkl3OGtTeTVRS0xzMzlxcVNWVWdiY1BFSkVuRGMzSzF5YzN4aERuRXNGbHNEbnpFTFFlZ2VtbXhWaWEyMUdfRWxZaU1LTEN3?oc=5"
   },
   {
-   "titulo": "Equipo antidrones de EE. UU. se reúne con el ministro de Defensa de Colombia",
-   "fuente": "CW+",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5cTFQckM1SThPVGFVTUpJcUc1SjdoLUVQRlRGMk03S0tmclRsMlhpRjdPdXNhdGZUczJsSGhqZjVHOWc1Z0F5SjEycGdQb1V0bGNhaHFLNEpTb1BNT2VSU294MEk5aEVSd2FZZW5ZVjVvR3lfcWQxMXZ3?oc=5"
+   "titulo": "HID Amico agiliza el control de acceso en Avenues São Paulo con reconocimiento facial",
+   "fuente": "TECNOSeguro",
+   "fecha": "09 dic",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa25yNGljNEJObE81UEJTN0l0WXJUVjNIYmpYYnRlM2E2V0NVR3JFdFEzMHRiU2g3TnJJSFdHRmNwWHJYSnhOdGJoeFRfWkxZSDllSjFYeHNNS0trSzFyVllqTVRKdXNmeVkzNWt6WDM5b0ZqZFV2UjhMbDhuYUN4ZTNCcUpjMWo4V0V4VEEtRlNRZw?oc=5"
   },
   {
-   "titulo": "EE. UU. ofrece tecnología antidrones para apoyar a las fuerzas colombianas",
-   "fuente": "El Meridiano",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWd0d2Rwd2FPaHBWdFpBYjZIOWozYnhfR2pabmpoaFpZT245V1lWNkFpc2w0OTd6NWZ3YVEzVVZETnpfWnNrRVBJOTEycXFWSDE5M1ZRLWRRYmpFT1M2VFhneWZnQXlQTjFHaFdvR3l3ZENwZHpVdVFPcDdMODdGNWhjdTlraFpxMFJ2UnNQZWhuZHBud2dVeV9UYU5hb3VKWUtOZkZrazlrWlVkcUd6U3hnRm5Ddw?oc=5"
-  },
-  {
-   "titulo": "Seguridad física y ciberseguridad: la falta de coordinación suma riesgos operativos y regulatorios",
-   "fuente": "mercado.com.ar",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd0pMcnc1bVFRUm5nbnhnd3F3MHZlU2o5OEFEei1OM1RaX3FsczRUTjZlMVdVbXBnVno4eXM0M3lVeHZXdXcyckkwM19IMmpYdjI2M3VUWU1Ta010TVZEdWdxbFBDbndKS21YZXpDZDBRQWxGcnN4VXBzbnYwakZEWmRfTVljVzI3MEQ5eHhjWHFkdWl4NjZUQjZsaEtmUEM4Y1lKcXE2QjdvU2JRMHRROEpoSE9OZU5lV2FtSWtUeDdmc3VOVnY4bUIzVG45Zw?oc=5"
+   "titulo": "Monitoreo de grandes concentraciones de personas: cómo utilizar la analítica de video para mejorar…",
+   "fuente": "TECNOSeguro",
+   "fecha": "08 dic",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXYzYmtWWDFFb244OG9QSTRTVkFXYWZVRVhjeHh2SGdaVFM5bGU4Z3JZSkY4YWt4MnVYSjI1NkxBaE9pbnBzS25pbDllT1d1LTU3THg5Mm50VjlkOHFRQ2QyTXJqZjM5UTNNSWxJSzRaSHFHbjZhRUtjOXdCc0VUcldMQWo?oc=5"
   }
  ],
  "noticias_mundo": [
   {
-   "titulo": "Zen Technologies Introduces Hyper-Strike Falcon With Autonomous AI Guidance for High-Speed Counter-Drone Interception",
-   "fuente": "Defence.in",
-   "fecha": "12 dic",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE9ZSnB1anoxVkZwdXd4LTZyZ1EyNzB4RTVpYzl1U0hZVmZEUld5TGFrOW9rS05tcW04TDdiMGNESkZQWmpzQTZaRkcyLXN0VThRSTJobjM0T0NQT3MzVzU3LVJ6S0VHVVVMT0VmQl9KV0NSWFZDdDRJMGhxRHlvQ090UEpPeDFKS2l6SklSNXF4bHcxZFVJa2h4WHhVanZDVzBabld2c1RLTnV0dmp2YUl0bm9LQ2k4QlY2WkxKRlFNSFgtcnRyRER1bEtQT0ZhSjBWRW5yU0thck15cUFoYXRrWlF6dw?oc=5"
-  },
-  {
-   "titulo": "Axon Enterprise Sees Growth Beyond Delayed Counter-Drone Deals",
-   "fuente": "TradingView",
-   "fecha": "12 dic",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNenhKWU5rUTFFX3ozUFcwb3AtR3dIcmNXSXJxWmdHSFZrZEs5ZmR1Zi1BbXR4ejVEaUljR1VjTURJRUZ2STZKYU9MVmZIYjUxeHBKZ2lVSW5TWWJ0RHA2RUxsOHhub1hXWG1QMmlab2IyOXA3S2tkMEJrUHlMNkdQSjJsXzE1WWR3am1sdVZlV0FCeVQwSjRHYUVUQUtRbDJnX0xDSkljbFhfNVFJc05LRnRVTW40akU3MThjbjFLX3A?oc=5"
-  },
-  {
-   "titulo": "Video surveillance Affi: traffic light privacy notice",
-   "fuente": "Gardanotizie",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGWk5QbWVyTmpEaGtJc1dvU2UzbFRCOTN0VUtNZnFsY2c4c0RHZVg5ZDJpeHNpb09KT3ZSVE1XYzBDVTBMVklsVThGOFNJYkRMZm4wUkphem5VclhTTm05TmNwMDFzVmRsUlEwMnNPcmpRZDRfZHBaWkFULWtNQQ?oc=5"
-  },
-  {
-   "titulo": "Securing Construction Sites That Never Stand Still",
-   "fuente": "Security Info Watch",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2owQXRtZm5pdXJyRzhwVkxFd05oRmFYS05vd0dQLVJ5VFhWV0FNUWVhQzN2aEowelZqeDJjU0UxWnBkbHlRWU9hem1GVEV4QXhrbEhNM2ZkbWdrdGZ6MkdkVVRTaERSVzBBR05kUGtRRHlVakRoa21xQUh2aU4xU2M4T1g1WXJUYVhUWHZ6anIxYnhMWnNuZFkyUGk3SDdmWnJVM1lKNFp4c184MzItOVdISF9rUkhwRi13TQ?oc=5"
-  },
-  {
-   "titulo": "The Holiday Rush Is Open Season for Organized Retail Crime",
-   "fuente": "Security Info Watch",
-   "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZWpILUlVNl94VktSYmNyUlN5c0R2TVVEeFk1SWZvQ291alk3azFNbE5LOWN5a1dXT2NxR19kS3hOS0x4WXRDV25fZWRpZy05aEFFMFBhVHEtY3JQQndQZmhxdnlCZVM2UDZoSmVGTDB0YVRETGxRakJRdGhDMHBaYVRFeFFtOU1GdE5nNUZNeVdBRTlWY001QndlVW85bndWTWlZeUNRMmVVaU8xMzR2RnpYOGg3X3c?oc=5"
-  },
-  {
-   "titulo": "Passports, Visa Applications of World Leaders, Prominent Figures Exposed",
+   "titulo": "The Vulnerability Numbers Your C-Suite Isn’t Seeing",
    "fuente": "Security Magazine",
    "fecha": "11 dic",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajN6eUpmZll3akV3QzQ5ZTBySnVoLUZNTGM4c0hrcmZYdWpkdjQ0WHlaMm43MlZnVWQ4eW5Pc3lnVzZtSS1SVVF5VG5kS1hlN3VULXBnV2ZPM0FsSk80QUtRV2lSb0dtOHpwWkxSUGF5VjQ5VUtrOC13Q1BsOC1Jc1Y5V0pMcG5kWGdlZDR3eWZ2MlEzQnlWdGVwbkVJalpIWDIzNDVvcFZPdUlYdVFVWHl4cnJZOEpKazdV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaV92LVRva2p2S1ZldWxlRjlrZmxKMVM4dC1HNWxYMGJka2U0SV9YQ1RWNlpmTGYtdzgxUGNJYVBCTGhmWDYyZUdhejBDeUI5YlBhSGRKQjZ5VnliYmVuckVSVnpwV2JiXzkteDZqQ2N3NG9vVUdudVhrSHg0Qmp6LWxPZ1dONGxZUFNYNDM1VE5ZQ2doVFFTcEtNM05jVFg4cWoyTzlFWjNqaWxvM1BsTW1JRnBEai1HWWc?oc=5"
+  },
+  {
+   "titulo": "Principal Financial Group Takes Systems Offline Following 'Suspicious Activity'",
+   "fuente": "Security Magazine",
+   "fecha": "10 dic",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEF1ZDJ1WkVkZ0hJWldpMU1kbFZRZmsxZDB6OFJNVFFmLTFSdFlLazl5NVQ3ZmlnTzZnaTZDM0ZLRFN3T3lfVnp1dU1YMS1Cd0QxTmhONERIcC1yNGtnYnYxNG16MllWLUN1Z0huTE1DOHJfN3VKUGlrOTFRREtpc296anBKS2dEd2locFlzNGduNWRQZm1KVGFYNUlhcV9UcVZ2Y3VDaFNOM19NaGwzeVpHWDZKVXdQMm5QMEU5TzJjNkhU?oc=5"
   }
  ],
- "actualizado": "sábado 12 de diciembre, 21:06"
+ "actualizado": "domingo 13 de diciembre, 21:02",
+ "errores": [
+  "noticias_mundo: HTTPError",
+  "noticias_mundo: HTTPError",
+  "noticias_mundo: HTTPError"
+ ]
 }
