@@ -1,79 +1,73 @@
 {
  "noticias_co": [
   {
-   "titulo": "El 60 % de las empresas desperdicia su sistema de seguridad electrónica",
-   "fuente": "HSB Noticias",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUw4R1F5VlRPSUxNd2xDVTM5WHRFRUZ1am56MFdJS29waDU3dC05anRneU5kTmRtc3RhMVdSb3lKak9rZW11UHh0NkJGOGF6dnVhbGI3cEUxUXBNTk8wc21KVFl0aWFGU21uNXBYdDhBbXR5ZlVVeklIU3VUR2NSZ3owOW9sd052Mk9PaURuNTZHeUZxTW1ocEtnbzE1cGJBR2htMA?oc=5"
-  },
-  {
-   "titulo": "Gobernador del Cauca pide 6.000 uniformados más y sistemas antidrones tras ataques en Padilla…",
-   "fuente": "El País",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSHMyMXdmZnNGVmU1SlY4bG9TNk9xTlQ2Ukk4dTBtcEotaGhmYXNKdXVFaFEyOEVkOE5yT19CVk10aDg0ZkM5OXk1MUxtUDB4Q0lINFFFeHZMNFhDRHJBMEkxVUtIekNmSDRXRC1qOVhLOVpaaU04OVVPMXZPV2piX0ZCbGVkcGl5V2FHMXJmdUlWdXFGMXY5eFVJd010RUFUTW9iV3JMMnBCclhibThwcldjWmtqdGpZcWZPOE5FVEpxTGYwbFRpd1l1UzMtSW9iaDQwUGtmaTlQQkk30gHiAUFVX3lxTE1rTUFlZVFLRnY0YnQtV3RNemFUSkFBSzRYN3Y2cXVScXNyN3EyVmRNMGFFd25ucGZFNGlrY1JhVFVXLWxXZ1YzVk5LRlBuU3FxVUhJWk16Vl9WM0Q1clFPSU5DSl8tWHg1enJiX21HNVJKRWlldVZpbDQ4cTgzU1F6Rk03WHpJQjIzMHR1OXVnN1pNSkVSaW5PYlFmR2ZZdGdPRkhDZWdnODk2OFR5eVRjY1JocExTRkt3NzQzcFhIdHNnOTZfblRGQnI1UkxEUkZQM1lJUEVhZnZMMVo1UG5VUkE?oc=5"
-  },
-  {
-   "titulo": "Rentas vacacionales y varias propiedades: Resideo explica cómo ayudar a sus clientes a gestionarlas…",
+   "titulo": "Protección pasiva contra incendios: criterios de diseño y especificación de sistemas de compartimentación y…",
    "fuente": "TECNOSeguro",
    "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDVhSGxlMDlCTHd0WFpieDNGeVRxZlRER3RMai0tc3VubV9mSDMwOVdCOHJBcnhSRWRFX2h1cS1QVjVXTUttMkpINl9QOEVxLUlQLXZvRjRRMmdKUTlqaFI1c2NGYlE4VVNiMXZLUmw1Y0V4RGlwelBwRThQRkVzenZKdEFYYWpHZ1hhWHZFTXVZZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFFRVk5tcUx1dmtnU0JSeWFfYzFCMDJIRGp2QnpwdUpmbDFxTk9Oc2c1Nk9pSUZpZHBJdE5zazlHR2pRN1lYMDhFQjhjc2hxME9aMXNaeThvOWxzRnh2blA0N0dfUi1fcHJlUWZnamhMMTcxVVlmeGJRLWFZVjRUSWFOSmJTdVZXTkZHTW8tdkw?oc=5"
   },
   {
-   "titulo": "Cámaras de seguridad revelan detalles del accidente vial en Ibagué donde murió un motociclista…",
-   "fuente": "Pulzo",
+   "titulo": "Nuevos detalles sobre la adolescente hallada sin vida en Bogotá: cámaras de seguridad revelan…",
+   "fuente": "El Tiempo",
    "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWTYwS05GYjR3WklwWUpFTC1PVEh3TC1TR0p2bko2TDhJbVJ2TjVuZm1pZk1Gam96bDNlLTdadmNTNVBZRF96R3ZDTGlWNzVLU09NeURCTFZvcG9tMHg1ekk2emtRSTVPWEJwdFFudmdfN19GM2tuSWRfN0NfVklaQnNaU0pfNXZ4dUlxcDhkUFhZYnVIRWltZnNDekJ4YjhQbF9RMUZ5d1ZCaGhPMjRnNUpYZnlWcmJxdlFoMHhqV3Jsdzdx0gHKAUFVX3lxTE1UZXN2R3ZSc0RDV0RseTQyYnQ3b01TTUMyeEd0UV90Q2dGaU5LcEhBU0dWMWVFWnBwZXdQZE5NeXA3MF9KcDVTVlY2SVVrYUtEQXdDOVlMTmc3Z0xRN3M4cVZrZGJlWWo5eVNPSVl4SFFKV3VPaFRKcXdkdFZMbUl2V3RwNmlwa2dhR0RhYkwxTS02VnQxNjRtOFktek50b21iNUxKOXJfUmNVamJhUTk4YzFFSnRQVGFGOWwyaDBNVGEtM0VIQlc3ZHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcjhMUEFkVElKd29QUlFvSzFseHNiWUZTR3lSZEdPaEw0VDd5V242ZE01ajZQbERIaEZNVmhWU1VvVjZxRFlWcWVaNlYybmp0UnhfVE1WQkRpNDFIUWFYYnVVQlhUQ0t2WG5fVFJjRUFzZnNxaExmMDhtbzI1aXdYVVNPYlZvT2Q0LUJZY3B6NzBXTnRWRy1kMkhoaEVJSkFUWUxweHZ5SzhxNnZKZFdhTF9JdmJVM0ZNaUg1dTRBSE5XMXhNS2xPRWZKMS1fZW1ZcUEzZTkyblYxSWJxYXhIZnRuNHFtcUJ2ZDZ4QkRzbzBaUG94R1RwWE4ySmdjeUwxWjMw0gGIAkFVX3lxTE44anJRTEk5VGhRU0k0ejlfRm5saDc2UWNDa0pTWVhZb2Z3WW1WUzBOa0QyNlNXcXhUTXB4RGJuNmNDWksyZVFtdG9qQjE5ZWlkZVZNa2xSTzFIU2lyQVBTU2NCbGJqNnZteWJVNWpmVzF3RUZBWklsbnRJV2J4eC1jLThndFlfamNBTllRZEJucnplNk90WlJGdTBrOENnRHNOVnJwd2gzTFRJWDhnampNZ0poajRuY0Y3cmtReEUtNEZLbE41UU5wOTBLMjgyV2VhOHNfNm9GcmY1bnlaXzN5ZVZhV3VfOHQtLVhZczZ4RVhXRW8zeDZQRkFSdWVoWGJTbWlHeHhrRg?oc=5"
   },
   {
-   "titulo": "Gobernador del Cauca pidió mayor pie de fuerza y equipos antidrones para atender el…",
-   "fuente": "Caracol Radio",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzN0aDFmY01QZGR6dmRUM3hBSnNBSGFXdWxNMFR5MnhGZlFfNml6cVhiZ3RlbExaZms1aW5EZTFpVXd2RjNYWXZuUVItcEZiT011SUpSUU1ISFhDUGtHalMwT3pobkxyVXM4RVVONU91MUlFcTF2WTB4WHNwNjNsMGthMnphOG5vQkFpT19zX0NucWY0U3A3RHFGYjlQYmp0clZiN2hhQ2VrODR4Wm1JSDJnZXBfVEJX0gHMAUFVX3lxTFBUTTdzSzhrbjY2Y1JFYm9nWTVPb21udDd6SmhLSldZUVctNnlsc0RJVlRiS0RuTXpoWElxQUNFZ0VoNm9rNkJTMEtENGlCNTFYdzgwLUpvOXY4bXVKU2lyMF83RUZDRzNHOFB0TXQ3Zm9Hbld0NG1iTmJibVdqRUpqSjhZMEtEZjVnc2ZQMWI0OENXYWF1WlRHMG9yZnZPdXFQYmlSak9mZ2NqbENvYlg1LVRmSEJMcVBBdGFJR1hHQkFoZkZPMnpFSlpFVg?oc=5"
+   "titulo": "Empresa advierte suspensión de videovigilancia en La Chorrera por deuda de más de 3…",
+   "fuente": "Panamá América",
+   "fecha": "15 dic",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSmd4czVlaWozTHl6Q1EyUUNYLTQzSWdidUtreUZLbFB2RzhRdG1fN0dSMmhPN1paeDZEb0ZfVEROMjlOQ0JoR1o4V2t3VUVGU0RlM2c3UzVGSG4tX1NGYnRkSERWX0VVNXZwZnNmRDV2aVJTeGpxdC1ydW1rSmtERFBwcEJYUW83NzYtSDRUVjBleFNnWFZuWkNleF85ZEVxazNEZmpneWhoX0J3eFpNaWVZa3JBdXAtYW0zaDJDS01Zd2R6V1JHRTh4ODJMVDJSazYtVjJ2M2l0Y1FETGxsZ0JXWUdaZm50WkF3?oc=5"
   },
   {
-   "titulo": "La Gobernación de Casanare actualiza su control de acceso con un sistema de reconocimiento…",
-   "fuente": "CasanareOnline.co",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1dQMWxHSm9tUGdXZHJnX21CWElTU3Y5aC1DbThNVFNmOGFPalpkUFNjV2VUTlJuUWVzVWxxMVJ0d2dpRVhYbC1sdlNaS3g2cTVhd3lYWERMaXo2djFXY1dOdXB3SEZEMEJNcDMzSVFsdEtnMXhvbzNEdjlFN2dUR3MzbEJZa0ExUDlHbE5wX2RqemhKMUVFVXlPWmNtVkJsTjgyOFoxdjNIaTFlNldPcHFBX0xqV0tFWk1WajY3RUt5dw?oc=5"
+   "titulo": "Equipos antidrones quedan obsoletos en seis meses: MinDefensa alista contrato por más de $37.000…",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "15 dic",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlF4blZWNURjV1BlNER6UDVwcHUxRjhpalZqUVNkalh6WXExa3JkWDgyOFZPdWVRQXhRdVdDNHFSb2I3NEpHeTNSVUhzcXRocmcyWmg4RTFMRXlMNTFGWmNVWG9XbkZucWt6ZU41N211d3piTWY4RjRPSUEyaE5tMEdqVEU4bXMwc0ZRZnJoNkhUSmVRTEZJQ2lNX2lUdzdyYWEzdzhERHlGV3NaSHF3ODhfMHZsQUVOVHRFbFZQa0s?oc=5"
+  },
+  {
+   "titulo": "¿Qué datos pueden generar las cámaras según el sector? Network Optix lo explica",
+   "fuente": "TECNOSeguro",
+   "fecha": "14 dic",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1hZTk56cGtYRTFQOWhWMXVhcE5QUW5sbUIxWTFKMV9FSndsRWRMZzZSVnUxc3VKV2IwMmJKMGdrSnprTEUtSTNERlFLTzNaYnh6T0lTaDNlckxyamdsTUZ6VTA1OXVxc1NLM19IcDBCeEFkNWtIeDNlTVliZVh1dG1VTVF1REJX?oc=5"
   }
  ],
  "noticias_mundo": [
   {
-   "titulo": "Motorola Solutions (MSI) Wins Counter-Drone Award Worth Up to $200M",
+   "titulo": "Nokia stock: Consortium selected for Finland counter-drone system",
+   "fuente": "AD HOC NEWS",
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3h4ejRWYUc2U043RmZ2QzFsRjJHQVpPN1hfblFMOThrMGFGcUFkdnNwOG5FUExZQWthSTAyYlFNajhzbm4wTDhFYVJjdWQ2MkhYd3RsV0Y3UTVDaFd1N3A1RnZuVFBPQzJIX0czak9KWUNmbzZ2RTh3bGhhRjVxZi1RRGtlR0J2aXFVRTlRT0plcGd0YTVnZDFtemI5NG1HY3VGOXpKcElzZzAzSHY4b2FiUElYNWFNU0VPS3o0MnVDZE81N1E?oc=5"
+  },
+  {
+   "titulo": "Missouri, Virginia Take Action Following Maryland’s State of Emergency",
+   "fuente": "Security Magazine",
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEgwbld4UWlIUTN6UG1ZSlhLc0hmeEdRcXNnM25LT0ZWUW1QZHhkSnlidHQ2TkNMS1BUbmoxSUEwdDJvbFdQOHJBbVd6LUtyN2YyRFdNWXRIWnlLZFpndlhuMlhITFhYMjZPMmR3c1pWQ1dmYjZSdkdWNUVNNXFlaUhxMU9NYmNjNk0yVjhOOWh4Z21XYmtwVFBoQkt6UFpwd2w4T0YyUDltSVE4RTRVZW4wcFdUVTJp?oc=5"
+  },
+  {
+   "titulo": "The CISO Role Will Shift from Security Gatekeeper to Business Enabler by 2029",
+   "fuente": "Security Magazine",
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWUF1N2liY2U3VFRtV2dTODFRaDA2VGx3aHQ3Ul9hTWFVa0N3clhSZ05xZm1HXzJhdXVhM21SbXFwQ19IQUFZbU1iM1NzWGg2aGpVakdKWFJ4VTZ6VlJiekN5OGZFUWhnNHQwMXVEdlBKZWpLS1VfV01XdDA0OTRrNURGQ2tSNDlVWW5fQ0doQlM2YWpNRFdXR3ZHdHR0WThoWFIzbi14NkNhVEdKV0RLdklBelBZZUc5Q2JSdmVEWTRodmppN0pXbXF4LVdsNGJ2V05BZVZLR0o0Yi1ybmc?oc=5"
+  },
+  {
+   "titulo": "Kiteworks Forecast Points to Growing AI Security and Compliance Challenges",
+   "fuente": "Security Info Watch",
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdEx5dU9odGNFVUJjTEpnVTJYbzN4TFVGZUdlc3lVdlFGZ1M2T3RFRUdVZWF2MjBaaDV6TUNGRlN0MV82Z1VJNGhiSm5QVUNxQU1oTG1JUU5acS01cXVjbUcwU3hJa2t4MHNMMExsNmVCa1NadUk2UDVrVFZQSkV3YmFGakRGUzgyR2E0UUkzWFZYeWN6NTdaUTVWV003alNuelluUGhqRFJKTURaVVlYWGdJWHgycjF5ZkR4R1pwejhxcEo1azJtaWxiZElGelpVSHhNRV94TWp5TnNQRTFJ?oc=5"
+  },
+  {
+   "titulo": "Get more from access control systems you already own",
+   "fuente": "Security Journal UK",
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtTTJpR3EzLWU0cG9WQW5pM0dfVDctNTNEQ1NBSWx5Tm50eFgxUFJSdjY3MEdabzdkQXJwOWZ1NklQV3VOVXdKVGpOQUMwZmE5cXVnOEM2cDJBNWhoVngtbERyUXBUUEZIUFc1QTZEQW56SVF4cmVfSXduTUI?oc=5"
+  },
+  {
+   "titulo": "EOS: ATS adds edge autonomy and ISTAR capabilities to an integrated counter-drone offering",
    "fuente": "TradingView",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhGNnFXQU1aS0R5TXkwWDBfZmliUEV6TnBIcXN4U2h4UzRXZ3Fvck9xOWwxWmM3eEpTYTJ1SkZwY2MzVzJrT0JLdXpueW5yQXBFQUlEaGo4dzFYa2tjOWdBT3RfeV9FczRDa0hUTzExN1I3OGN5TGZMMFUwT05hLWZpcTA5RFJjX3JZMzNuWDZ3UGRIN2h1bHBCYnVKNVVfS1M1ZVpIelNzTVowa0JKcmNlVUVRYW1WNV90V3FDY0tTNGs0?oc=5"
-  },
-  {
-   "titulo": "Lumana Leverages NVIDIA AI to Expand Retail Video Surveillance Applications",
-   "fuente": "Security Info Watch",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd1JuX3czWG1IWTdzTkR2U1k0SUFETlJhRHVhMWM0QmNVeU1OdHVKWnpNNWVRLVdZZ3lpV245R18yZ1JhV0tnektjMXZ2SmJtZUpYeDVaZEQ3ZHpRVFhUcHZweGVsSTk4S2Z2U2paSVo3QkFkNTVrNE5tZG45UHpCNEFad05aSUxSU3NXLXZDcXgzYmc2aERGWXkzUm9fWEh0cVRtQmk5RHNzQXVfUlhzQmhfLVNMekZYZ3p4RTRpOGQwZExpWG16SUZrTWF5QnEzWHFyblZLOWYyUk5VSzdXbjM5eTgzZGxF?oc=5"
-  },
-  {
-   "titulo": "Balancing AI and Human Judgment for Stronger Security Outcomes",
-   "fuente": "Security Magazine",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFZMemZsZzlfSHAwR2RkRW15UzM2T3lqLWhfaHF3VmF3N1pNU2dIWVFJOVZOTGhYWVlkZm5tbVFJVTRHR0kzSkNFZzhVOHJjZ0x3SXMxMzZmdmQ3T2p0VktsRkx5WmJUQ0tGTHRLWWNwWm94c0FjcVA5c3AwTmJSbEhYM3FPQktkMTdDTEJITTBiUFRmcFVqdk9Vc1BScVdsTlRzZjk4ZFMyejRS?oc=5"
-  },
-  {
-   "titulo": "SIA’s 2027 Security Megatrends Highlight Shift to Software-Driven Security",
-   "fuente": "Security Info Watch",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdWdTd05pcXN3UFljcDBBeEFnTUtVTUl6WC1yY18wcEh6dkJGbHFvOXJzTmNqRnBRUU5FMjdvY1M0M1lac3NXS3RvQTVZQkhORkdISDBUWVBMTGRrSVU5X2tVVDJ1ZU9UMk1Pd1hVS0c0V2JHSDZKRWkzY0FkY1pZdUFnbklLY0Z2RmNubzFvLWtRUGNmZUZCRXpaY2p2Y19Bd2g5LTAzTFo5dWNNMTNKRjRCeEFWbUhqWjUwRjdQZ3ktbEdjWGMzTDMtdmVqY3k1S0daYk9CakJvTFRyNnFlYnJXMFJ3Ulhac0hPRzhMOFR1ZjBMbFc5SUdRcw?oc=5"
-  },
-  {
-   "titulo": "Pwned Rewind Is The Spotify Wrapped of Data Breaches",
-   "fuente": "Security Magazine",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWG1rZXl2N2FCWkl1b3YtT2duUDJHLVVNNktuUE9VUF84d21kVUVMWmtYNjA3a1JmT0ZrYm5Dd1A5dDFuQUNvZHZaUzgzQjZzdC1hRmEyMFlsVkZfMVhnTDBGSW1VTG1FalJXbmkzcnMxTm8wblJqbjFLVWJQSktqakFsamVlU0QtTl9GY2htTkstaXhQb2R4anREWGF5R2doVjJV?oc=5"
-  },
-  {
-   "titulo": "Cirsa praises lawmakers for bringing biometrics into access control",
-   "fuente": "InfoPlay",
-   "fecha": "16 dic",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXNQMG51OEtHSk5LOTFoN2FvZ3BKVGNNS1cyUEZBOVpHZ2d2S25iNlFRUUxXQV9tMWdIOW9RZGk2TW1DQm43X2VpUmFpcVRtS0Z6MWJWRGt2MlQ5NnRFOTB6RGdpRFRETzdkUVEwbFVrWDJ5aEw0M2szS1IxNlNGbGhqYVFuczRBOXMxYTZleVlKM0N3QVhlUENQTG12WHBfS0FYRFlxZFNCZFU0TzY4clF2NjdoVzU5SGc?oc=5"
+   "fecha": "17 dic",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaG83QkwyTVNkcGl2Z0V0ZkJrc3RRVk5CSWJZM2YyR1hkR0g4c2VIdUdqajM0R2NlQTcwQ3JQczhzdm50OFdBenNIcUdMeE9XdXVzX0kzRVU1UXY0VERHZGJ2REk1ajVuckI2RFY2ZkJaSFpMYmRaNUZqdnVDclhnbHFiV2JFZ0tGRUUzMnJGRTdfYU9GODd0ZTJiY2duLTlWNmp5WVNzaU5OTndzOWcwM3NiQ1d0aTdBcVJQZjBsWk9IMEp0VU9yNm0tUVVmMXFCSzlucTBhNEFWbzI4LUp3WF9iWjQ1TWRqazAtLXEyNFdSTU5kcGxkNk84M3p4ZDlhVFE?oc=5"
   }
  ],
- "actualizado": "miércoles 16 de diciembre, 14:58"
+ "actualizado": "jueves 17 de diciembre, 11:44"
 }
