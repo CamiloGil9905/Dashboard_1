@@ -1,55 +1,79 @@
 {
  "noticias_co": [
   {
-   "titulo": "Cámaras de seguridad delataron a presunto ladrón de un local comercial en Chapinero: llevaba…",
-   "fuente": "El Tiempo",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdmtTUHlQN0dTR29jX0RHdkpONEMxamhjaTdKeHdwV1pQejNUallETWZQTzZhRGxpRV9pcFpGbmw0bkZ3ZDZEOGg3M0oyZEVQSlJmYmpESmhOaHNZeGxvVy1vNzN0RGhKQ2d5a3dLSUtmV0JfdnVsY25TWnJndWgwTWNFOTB6UWxPOWltYzNVWTFQcTVZLTRwOFZMR01SU2k3Slc2eUF0QWN5Nm84TlJwWUQwaHNmWVVmZVRIUWR0aG5HT013QlpEWl9KM1VhaW5JUmZ0THgzblJDYTdtZzUwbDdCMklIZzZNeUR6StIB8gFBVV95cUxPcVpvUHBtam9QZnZNVmtDQ0p0VmhScWJEZWdDMFlDNmFUaElMVWh1cTV5ZWl3QkdFRjBBWmo4U1F3NG1QcDdVYzg2SzRwUVhZa19jM2FzOS13ZFBBSUFwdVZSRDJiR0pyMmRqbHR1TlJzOVhBdEF1VFFFb215ZWpZU25NZDVLN25qZWhxM1hYNzVsSDB3Z2VRUXYzOUlucWlSY2JCV1JSVkhxS1hjTGVpcGdSSG15WGdIMi02UEJoUnJyZG9NREotS1JQVTRxc20tZ2phWElkeUNHdE5iMzZva0F5TlNRa2xnM3ZTWWVHeTZZdw?oc=5"
+   "titulo": "Colombia y Ucrania exploran cooperación en tecnología antidrones para fortalecer la seguridad - Emisora",
+   "fuente": "Atlántico en Noticias",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1NPbVQ0eEVSaWJiYXg3YkFQVUU1c0V6T3FlbFB6U2IyZjMyRi1GenhvakVHdDhESWdERDFvdExseU1CQjJNN0ZqQXNwR3BNclN5WjdkMFNkNnpNa2ZfODl4RXZpVlVoQWYzVFUyTzZqVTBFUUI3UmtMTmhhbTAyTHlsVTRncm1Zd2RvenVEZk1fd1B3OWxVTWtYWWNPaVJHMlJLd2xMallaQWZrb19hZ0MtTm1zYXRSSVpBS2VoeERaWXZDdk1uQ1BxUjFPT21ER25N0gHbAUFVX3lxTE0yVFM2MHZpLWkwWWE2SlpWWmtEVmV5R1dpRnBYVjcxUEZhVURpRy1jN1YySGJYTW1VYVB2ZTlLZzJORlNsWHlQT2ZDQ2lVMkhUNkZ2Mzdrb1Z0OXZSclVhbTd3WnlKNUw4dU1VSjJYSGVsenM4bUg3WjdWMWRaalJTVFBSMy1MSVU5eGlzV3Q1VEN3bW1RVlprcnNLa1RtWU1IYTZTYWxFSF90X0tGUDk0V1dJa0NNc2I3aVRYN0hFNEVjN20yZjFsUkpURnBfbXZsR1pTTVJxWElHVQ?oc=5"
   },
   {
-   "titulo": "¿Qué es un sistema de gestión de edificios y cómo implementarlo?",
-   "fuente": "TECNOSeguro",
-   "fecha": "22 dic",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2JvLUdkOURLSVpYVmhEdnRNTHlZb2g0eGZIUlQtYVYzTHZzV0ozX3RUaHlUdzhOdzhlOWZ6M2F6dnExWjlmVVVlOWw1RWRlUGh3SHo1SDhKdXpTbng4Y2Q5UDJQYXNuakoxRnpLNjRoRzN0S3VybmM2RERmTWR2SjV2VU55TUE?oc=5"
+   "titulo": "“Estamos dispuestos a compartir desarrollos prácticos”: Mindefensa ucraniano sobre una posible cooperación antidrones con…",
+   "fuente": "ELHERALDO.CO",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNWdTR2NlMEpUYlFUUXJOQkFySDNJeDdWNXkwLVJRNlJra2EwU2VIYURGS0dQaDYwOEJmYl9ramptbEJjbGJsMlEzcy02a29wX1oySG5DZVB4cVVaa3FCLW5mdk92bG9ibzlIQ3JmcXczQlI1QVJ6eF9nTlZQTW9rNjBJSVV0NzNiWWVJZTNGTVY5ZEJZaExYbFZka3BaN0VNT3htUkhxRHhQb2tsR3kyUE9iUmlBM01KdEk4YVVhZHg3LWpkZ3VWNWxUekNBd2kwMEtKa0U4b0FGaTRVdGtXZXVB0gH8AUFVX3lxTE5ZQloxb1I1cnozdDNzcFJXV3R0VE5NNVFGazVuYkdPc081ZjRHc3RNb2d0ekhEaXVkVlF4bUJ1VFRzTzg5c3JIaUd6aHpLWmFTUmF2cllwNkVWMV9RWkF1ZWUtOUNZc1N6elAyTExqVnRiZXNNN1loR3Q0RjVmUzlaRkdxS0ppd2R5SDJVNXVLcEt0QmFpNVk5d01pY2UtOFdSTE14V0FEZzUwRlhyUmpMVFpGbnZwa2RNbWJxdGJ4NTdmMFdGT3gyVHdtbzRwdWdGVmpFUjQ1QldoNzFmYzA0bjhCN2tOZkgxaXYtS0NKVGd2SXRjX3V6d3Z4Wg?oc=5"
+  },
+  {
+   "titulo": "Los ministros de Defensa de Colombia y Ucrania hablaron para cooperar en la lucha…",
+   "fuente": "El Espectador",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzJUazdFU21iUjV6cUhiX2lSdjhEcUU2blBYaEVJVG96UGJudEFNdFRsR2ZzcUc3NmlUd1pqbUczS29jaVRmZDJ1TWUzQ3VXSTFRcGtnSGVXeGZIOS13eGRZUm1pOFZaTnljU19XR2h0NndFZHVDdWdLZ3A0Zml1T054ckdhV051ZmdiQVZrMXduOU5pckVxQkdvQ0U5S09Rb1gzdHFNQk5XaGlReUVWLWNKc3FnUW5sNnRWazlVMXd6blAzUC1qTnQ3elFFaFNL0gHkAUFVX3lxTE1BNWNvRHoxbmpkTThDb3Vqd3VnR051djBzMEYzUWw0REZvREtkMjlIUFRzeHhKRlRJY25HR0R0MzZJNGdGMk4zOFdPM3B3UDkydDhuZVZJTUpLQUlYN0NVTDhwcXE4QXpFdGhseDQzSkZDbzhPdEI2bjhGclBhTmNOdkRpQjBUdVJQcENIZmpyRUlfclZnTFFrTDVSTHNtb25yZ0dWNjExa1BaMWg1ZEhwdDhkMll2WnRQbjdmVS0zN1lKQlQtTUpBSjRXYTR2ZUlCZlhCVFM1ZjhWY1BOcjFkdXg4MQ?oc=5"
+  },
+  {
+   "titulo": "EZVIZ proyecta crecer un 70% en Colombia en 2027 impulsada por la seguridad inteligente",
+   "fuente": "portalgeek.co",
+   "fecha": "23 dic",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tUUFxS0IyUXk3cGlzekxibFUyVmNCSlI3aEVXdzA0UzhrXzNfSEJ5ZFEydlRMRDhjT013eDVKWXhQLWZncFMwejJJN1B1c1BQWFFQcQ?oc=5"
+  },
+  {
+   "titulo": "El Gobierno suspende el contrato para un escudo antidrones por sospechas de corrupción",
+   "fuente": "EL PAÍS",
+   "fecha": "23 dic",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEVfV3FUalVaczRINGQxMzlPekt6eHVPUVpaZW9TTzhGSm5jUEVocjNXZWRIcHBCd2l1ckMzaDdpTVVDdVBOUHloYkFlY2h1LWtlWF9NZlRPQ0l4ejI4emJWcVFqc2xSeGNwX0JXejRVRGRXa25ILXg5YTB6bUJaWUlETGQ4Ul9lV0VkMm93bDdkeGFNdl9mdTZXWm52WTBSNmNZNXFxWm42UV9kS2FScExQNmVBSG0zcEdWR0c3bV9Ldjg3cWNlV0ZSajZvbHR1WElVadIB6AFBVV95cUxQcmhUenB0QmF1S0hka3lSZGZOSEdRa1dLZVVZbHNwQzJzazY2UGhEWEN1dXpzOFV0c0ZzRUlxdThpdFhrZUVHbnNxdjh5MTdLWS1qc3laZmpNREJqWnVYSHUxNTZoS1dlWXRIUTAyRUpXaU1iS2JfdGhrb3FQcWdWVFQ0RkdiZXRYWFVIY2xidWl1dlBUY05kM1J0QlJXOWRpZDdoMW5IMEktcWhIclBSLWo2Mmc1QmNLQXdoRHZ5Vm9KSDZuVS04eVVlMDBnUXdlaU9SSkdsZ0syS0pzMldNR1laMTFvQWli?oc=5"
+  },
+  {
+   "titulo": "Primer centro de videovigilancia ambiental en Colombia: así Bogotá triplica el monitoreo de humedales…",
+   "fuente": "City Tv",
+   "fecha": "23 dic",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdU9saFpWSFhXRGowRHdUWlNOaFlxN0xBMDVrbXR1OUdRT015Q0lWOEFpLThDaTh4TER2NVpRakFaTlExWE1yTGtVeFVTMlVtVDVLWmRZbEhtR2hxdEZvZ2s3eU91SjczZEx4NkRCdUJ5TE1yWEh1NG1tdHo3bmJTcE5ud3lQMFVQdjhrZXA5bTRQc01ERmpWc0tVRElDNjl5QlliNklWY1BuQ2FaX1owZm5wMml6Uk5TcW5Ed2NzeEVJWGZVQW1oQ05sd3FFMW90dElvNFc0V3haRkp6dWxWRHEyRnpnS3N6OW9nYjNpbWVneENIOWR6OEVGQdIBgwJBVV95cUxNTTNVbU1zeEtxRVBJenNsdG0ydlFTVDRKX1k2RlZNWFhBQzdQMmtZY04tRmo1bFBjX3ZIU1lYUXpidWt3Y1M4QmZBLXU2U20zMWVGYXJZM3VVRGFteVFvWFluSTJwTFE2alAxX2dMZFU4MUVOYkMwQkpIWGZZSzBsQkxMejlxamdRYmcwcjV1SW0zYXlNbElDb2oyN3VESGNLZkJsWVFQRWFWWUkwMjI0Z2tRTXJDc2Y4eXktMXJjdEdnSndhSGVIUmdHdm5yVXJfY1BKbGRDbEJCbWJTakhHVlloTUdCZDY2Y05VQWJoM3IyLWFPWE1TeERMdkZzUkVpRXVZ?oc=5"
   }
  ],
  "noticias_mundo": [
   {
-   "titulo": "What state CIOs should require before FEMA’s counter-drone grant money is spent",
-   "fuente": "Route Fifty",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnlSY2kzVHBLS0JPMWx4dWtwVkxETWRvNnJ3RklYa2hzN1ZGMHJwYTBOOXBzQnVVQUZTWWcxUWw1WlB0NHBMekNNaHBiLXdNNEtONVhFOVpsY1VhRFdueWlIb2pMTnN4QVpjb0ZQN0xudXRvYVdOQzZRNE1qUW5fYUN0YVlyU3JjWXAxYnJ6MjBXSU5oUU5MczFfUEVDLWU2OGRidEFNbWR2OHB1M05oYjd4VnNzN1dCQTJXRFl4V2RfQ3kxUFY4ZGFCdEFmamw0U2M1dE50d2x2Xzlnay1ocDFOUi1OM1dTQ1E?oc=5"
+   "titulo": "ONDS Secures US Army Counter-Drone Contract Worth Up To $500M — A Look At…",
+   "fuente": "Stocktwits",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlpdXFtNkdnUmhBdTRoR04zeTZURXBlTlp1Y1JnZF9fc2FPbXMwaVo1X0lwWmRReXJRaVliXzBVRzlXSDZCamhINDdQV2Vzcmw4c05EbkF1T21iUExxbE1FZTRLQjZTTm5DbUVGNXZiTXhQV0d0UUNzRWdQaTZUQjhVUHZFd3JpYWZQNWxJWE5ieGY1bVZwV29icmFQVW50NW1ZWHFfUFQzb2l4Wjd1TGpVWFBPLUVZcVBHZzNFcHFXZWZFekhSY05VQjNVVWN6c0lpM1VwTnZkLUlRZHZqTEZnMTBybkU0YlE?oc=5"
   },
   {
-   "titulo": "AXON Gains From Strength in Dedrone Platform: Will the Momentum Last?",
-   "fuente": "TradingView",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUllNMlpXRHRMTG5JcDVUVTAzX2lZTDFjZHQyQklZSUJkVzlBNTZuNUZhV3czQmY1eXg3ejE3WjQwNmhIWF9ZSXpkNklsMThxYVdpS1RzZUVnbUxhME5yTWpndGY3alF4MS1XZno4X0RvSnFqM21KTTk5TE9aSTE2MTBFQjRpRk43MXFkczhOV3pSUE1XZVlGMEpEWE9Za3dRR0QwVlFscV9lVDByWVlWNXpaMHE2YVc5aWU5YmFCZ28?oc=5"
+   "titulo": "Patton AI launches Duck Puck, a soldier-worn counter-drone sensor",
+   "fuente": "DroneXL",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHNGS0VfeEs3MnN5ZzFybFdqcEk2OVh0VzNkZXZqZm5Ddjk1c0MtelVkQkVsTEVqRmQxdUFRcFY3YU9QOUt4czFiR1NESmZLS0dQbkE3TEpPMFlfNWFHaG9McjVubWlNZGF2XzV3Vm9HMmd4TlFBcUU1THowVTJwX0x1bEgwcmhEUklDeg?oc=5"
   },
   {
-   "titulo": "Nokia Defense Advances Finnish Border Guard Counter-Drone Capabilities with Tactical 5G",
-   "fuente": "The Critical Communications Review",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ3NObHpvMFZoUkFlUFdlb0ZuSmRQcFluY3VidXBINlVqVG5xYTBWUldtekNfQUdyaERKVmpPZGFVVHBpSE13UzMxNHk2dzBNOTRpbWMyTURvX1pDOU0tQTJBcGNQZjRqOGNUaE5XeVJVM3pKZHhLY1dFSG5jWVMtdHBJZmEzUGd4OTRCLVh0blJ2VWtXOG42aGhIZHJ4dGJNVEE0bk16ZTRiZTlIbmdPV2NLVWFsaXZPUE9vY3Y2alZDc21icm1wdmhiZzRZZWJ5TVJlYUgzbG5YMDRPNk1CLTlB?oc=5"
+   "titulo": "ZeroEyes and Vizgard partner on U.S. counter-drone technology",
+   "fuente": "DroneXL",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GQ29tMWdiazNkaS1jOTBMQVlsNlRERHlQMTRkeGpXMVM5RHlvX0llR2RSRXZhR0FMYnNMNlNGQWxGRWtLZHJSTndjM25iUlE3UFlLNlBBZnlwRkJkckpXbEowclNDMmZNM0pUSTVBWjVpZWp1SDYzeTlWX01Wdw?oc=5"
   },
   {
-   "titulo": "A Year in Review: Security’s Biggest Stories of 2026",
+   "titulo": "AxxonSoft Ukraine refuted claims of ties to Russia and explained how its clients’ video…",
+   "fuente": "Українські Національні Новини (УНН)",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWktVTm9PdTgya0F4LTV2c0VsYWR6SUZtaC03LUJwQ2VqbWpkOHZCdDRhZE94SkI3NGRpSDRqZ3lzZ2R1NzNSbHVIc1JzdGlwZHNWOHBZTlEyMVpvNFFmSjM5S1NaYVJwT28zTGdTanBqc1dXaUEyZnpYZE5hT25adk1OSVZFbzVpLXFFWmJmQ1pIZUxEYzU3WEV4dGtQcThUNER0akZNQkdSNUtWbzBMSGNiR1lmUUkwRGlvRmhFMEg3YjhhQ3dxNXJZakRlVmVJai1xeVZCYlBoU2NWd1Q1NFFMM3pfSktfbW00U2VXQzZaQdIB8AFBVV95cUxPY0dlU2FIUUFRRFFFMGFiQ25lOGVfMTdDR0dva0IzMUI1X1lLejAzeTlXVzRXVm9hUi13bUhIbi1TVVNRYzlfNUNXQTdyaGl6SVluUHpZdk5BTEhmX183azFJOTAwUGtFSXdIQXNKWlpDVmc1WGNqOUc5ZnFpMUVmNkRDRGlQeWp0U3JZSlM1Y2VzMHZqTmRZTk5nWG1odWJpZkVaYXB6Z2Uza3VTd2dCcTB0RDJWd19BNkE5TTI0X09nQzFxZGVRWnF6TmN2WnZ6R2IzQmkxQ2Y4V2lvbGtUOXRZZ2F2b1RyQzR2dUZEa24?oc=5"
+  },
+  {
+   "titulo": "How AI Is Changing the Holiday Cyber Landscape",
    "fuente": "Security Magazine",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjRLakk0Sk1GYjE2dm16Zl9VZkN6dzh5WHFxWXNKVEJjNkRydGU1XzBoLTVxb1h4OE45WGFUclB0dXVCUTdqZW8tdHB4QmI0eUgtNWZxWExzM21JSy1oNVhGM0JzaEcyT2FDbGhyYThnbXF4dzNPcjJ6UkxNT1VaTC0wckY4dzB4ZGZTbnUyRlgzUzRBcnNHWUswQ3FmVTlH?oc=5"
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1QzR3VqNXcyT1pidm0zakFjYTE5Umk2RFJLOGphSFFpQlZCT3J4UTJDSVN6X0twcEVTdHZfeTk2QVo1enoyZ0Qtb2VtTWtmSFRNMHUxd0tidTBEVDFuTjh6UWNPR2FDc1hnOXJ0UzFINDhyZl9sbjFQbzFkaXV5Tk16UFBGWDZJX3U1WkdmS3d3QWQyeUVYUHFoUQ?oc=5"
   },
   {
-   "titulo": "As Middle East Tensions Rise, Workforce Safety Faces New Challenges",
-   "fuente": "Security Magazine",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXNjdW9HQ2h2bDJWMmdORERtXzh2TndfcHp0YzQzVWxHaWh1N09xbUtaRkg4VU5heEktampRVW1McWFWWkVfaGw1UFlNTmZDdXFIQTVWaElQUUcxbmlQUGVUZnB4Qk5idWRDX1owelYxTS11VFRvU2ZLMFUzZVdwQlJHVXEwdFdtWVpsX0dXc0JvVVROZzlibkVzSHBfTUJwdFVEa183NXFVQ3ZrcTN1dExVRHl1QQ?oc=5"
-  },
-  {
-   "titulo": "Pocheon Seeks Defense Innovation Cluster for Drone and Counter-Drone Testing",
-   "fuente": "국민일보",
-   "fecha": "23 dic",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWTUlSVW5OZEpJY0dDS0pxSGJBTmtJcTkwQ0x1WU9yMWJHT3J2VnF2UHZfRjdKX1RqRUZIb3VlajVVblRycERIZ3R5Ny1Wd1JZRUpCTU5SU0FpakpK?oc=5"
+   "titulo": "Iraq Says Counter-Drone System Passed Detection and Shoot-Down Trials",
+   "fuente": "The Defense Post",
+   "fecha": "24 dic",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xLUFsLURYZ2hEYmo4enkxS3BkYVJ2ZmRSZFhGWG5QWDV4RW0wTGpCUFduT2MwYXk4WmNpOUdYd2hOSFlQRUZhR3BhX1lLbTFSbXBETXhPWFM1VGpZSlR5YmJGR2wzLThYVkpPLVY5ZDZSUmNnVlNDYUp3aw?oc=5"
   }
  ],
- "actualizado": "miércoles 23 de diciembre, 12:27"
+ "actualizado": "jueves 24 de diciembre, 12:22"
 }
