@@ -1,79 +1,67 @@
 {
  "noticias_co": [
   {
-   "titulo": "SIC inspeccionó al Ejército por posibles irregularidades en compra de drones y sistema antidrones",
-   "fuente": "Noticias RCN",
+   "titulo": "Sigue el pulso entre Mindefensa Mora y exministro Sánchez por el plan antidrones aún…",
+   "fuente": "Caracol Radio",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2Q2MGNqRE50LWVFNFRicGxVMTh0czdPdjd5ajNvMkstYVd2aGMzQ3RsV0dwd29ySUdTVHRyQllmN1ExanJZaXZTd2xpUU8yWk5KQi02RkFWMVJodW9HeElaWGtybkQ4ZVZMZkx6aTYyQWJ3SjNDX2dRNHR6aVU2QWlzY0l5UzJlblN0cnhYeDdqRnBVR2ZxX0xsMDY2YXR0S2NPVV9uS2x0YkRJajFVb2xNZ2JoaHF6WC1hbUVPRjVHLWdJMjItRDNuRzFId9IB4gFBVV95cUxNU0VPbnlZXzZuMGNtSXRZNklEU1JNWHU0MkluaW84dWZaemNlbzk4cTBuTGxjdVhyd1dzZXROamFnSWpxVXN0QjhyZEh1em9MWHRzclE3akczQlZoeXhXeEhSNmc2ZEIwLUFMT1h2MTRvTUkzYW9Oc0c1d3dzQXJjbWZZT3haUXdlME1FQk1TaXk4VWNuRDh5bHBSamthWEFqdy03aDY0ek1kdTcycVJsY2pGVnp0ZkY0bHFJTE1rdDVWYWdHbi1JTW9rc09PbHE2LXl4ekxCVktKMW91NDBNVGd3?oc=5"
+  },
+  {
+   "titulo": "Qué es una ciudad inteligente",
+   "fuente": "Caracol Radio",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wVzcyRW1GLWh0aUdVY3IwQnRsMFg1M2RzTjVBa3p6SElIM3Y0NnhUQWtnSXBXaU5IakI4U0RfUWRheDBQNmVpX1MyRnRQNmx5UHU1b1dpRFU0cnBnOGdTeHFlcEd3cW5Pc1FSc0VyRFp0UdIBhgFBVV95cUxQMGFYRl9XclN4Qmt3SkNPYVJFakhaeFBUNGFfM1A2d3ROUlR0YkI1SVpzazFiTnh5SlZ2S0o4azBZQmxDc1hrLU8xS1FhWno0MEh0YVYxNF90OXFSYmttWTc4bXItNS1reTBJcWhrTU1ZVlVmWmNHOHR5dGxROGQ1bWxDMUlWdw?oc=5"
+  },
+  {
+   "titulo": "Colombia pone en marcha proyectos antidrones por 38.000 millones de pesos y estructura un…",
+   "fuente": "Delta 13 News",
    "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdU5YUElMcDYxSGVBZGgtbk1DZ2lqblVxbHNjQWdMVG9UM256WFlRaUtiVWhYbkZMRWpxWjAzcnIxSUp6LTdMS3ZuNmdMQmsyVGlPU2xMWUJ4TzdIWXdfSGxuS25JZ1RjNS12Zl9IMDhrdFZoamhGRUxiX2hfYUxsd28xaVU2UTZ1RTVQR2txSWM0ZFluSzdDS1FYeGs4Y3ZKZ0VfT0FLVE5Gd9IBqgFBVV95cUxQWlBSMm1vLUJpUEVSVkxqUVdCYjlaWkZTTzZON1R6Wl8xeFlOaWoxNFhnM3ZwaGhycnpQdWY0YTBmTFg2ekgzVXQ3Sm8tM2RhaWw1Y1RhSElFXzZvX2JPMHJRa00wUDZkdFFJSi1zclNKLUV5SWlmZnBMdU1tbmh3WlZYbWdCV1hhUkpUV055YlVJNGlxZkd6YmdHUUlfN2psZHJiRVFUYUZTUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2h1cHlDTWZ5dGVTeFFleUU5R1dPUXFhclU0Q3Q4UEE1NHRwRkZKUWFWZVlqMl82QUtrZ2oxbXJwQnluQldqaDRmVEpSZ0x6NkZLcFRNa0VkMDlSTVNuSkVMMWVuTUljWFpmcUFRVWlUYVVodktDQUlOVktfUEtGcDRPNUhVTWszd3kxYV8xaFd6ZF9BS1lfUmV0cFFUcm1wMFdjNHk5VDlvWk00Q25pYW8yU1NtNmtzQkJSMzFyam4wYUx1UGQwVGpkbmNOc2pQbjJMZWhDUQ?oc=5"
   },
   {
-   "titulo": "Videovigilancia en Bogotá: 513 cámaras cuidarán 20 áreas protegidas las 24 horas",
-   "fuente": "Emisora Nueva Época",
-   "fecha": "27 dic",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcUJxenQ1VXMzNEhrSFR3LXdUVHNuZGRhX0tpVllYYldmSDJoM3dlTGt4ZXN2WnRRY1oxckdJZFhxSHRqZHh6M2NHSGdob081bGVSUTdfVThZVFVJbEJYYk10d3plc1labnFOS3A0amlfVW1mdHNaT2RxZVc?oc=5"
-  },
-  {
-   "titulo": "De La Espriella anuncia modernización de aviones de combate, pero el plan antidrones sigue…",
-   "fuente": "Howl.link",
-   "fecha": "27 dic",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02MEQxMi1QTWY5U3daSFFBX1piQnRfY2VZZGpYUlUtQmhUbjNyV0ZfQ3lUYkRYRHVyVTRr?oc=5"
-  },
-  {
-   "titulo": "Mindefensa lanzó duro mensaje a Agmeth Escaf por escudo antidrones: \"Una verdad a medias\"",
-   "fuente": "Pulzo",
-   "fecha": "27 dic",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2hrR3VBVVVSMmpYT241UkNteXRCOEVQYjJPUXFOUnhQZm5fdmNTdDc3SUJ3cEFiTXowNHhvR3M5ck9OR1JJbWlGdmNRSi1NVlN5eUpLWG1MeUZ5RGQ4SmVmV0NFZkFyU0RnclJpRnBMclFNbVFhSHNYdHdJVUdVNm1IWVBsUVdYUlVIaGN6SVhybW9ESm1kbzhkTklSbnMxSjIyZURQZDR3RUpHakHSAbMBQVVfeXFMTmN5WUhmLXpmX1p5aVpjVllUWUxYUTZQYWw3ZlFTbjdGdEZfdmxkRjJRTGxUc1NmY29mZXBKTndOdDFtSWZ1NWo0S2VBUk5RVl9LV1hFRHZidE1GZGUyQlM0N2Vudm5MNjRDb1otbHBOU09BeWFCekZkYXJUYUdjZ21UZVRVMkxTNU1qb1pZTzZpUEdLdzNnaWczOFFHT2Q1X0tyYjdVT0c3TVFWZXhsSDNuVUE?oc=5"
-  },
-  {
-   "titulo": "Jorge Eduardo Mora se pronunció sobre la polémica por el escudo antidrones.",
+   "titulo": "Plan estratégico antidrones del Gobierno todavía no tiene financiación en firme: necesita $7,2 billones…",
    "fuente": "Infobae",
-   "fecha": "27 dic",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORVVRMDFpWDIzRnVqc0JxZHZhV2wyVnBYQ3ExcWRzb25WenY3Z1NVWUJ6d0VyTEF1eUlLVXY1RzFNUHVBcVpmMjhKR0p0SXV0QmwwYllUdGdsM2FfX1QxcVN0VGpleTBoVENMaW85cW1ySXhVWFVkS3BqSGpfUk8xQThiN0V3d2FHQ0MtM0xoaUs5LW9McTZNZlVTODRPbE9LUHczejZlcmc0cG1pOUlYT3JNY3VVZmpHSk11Y21Vd0RmX3ExRVRlU2gzcGpaT0o1NV92ZXFxNEd5UHNpOHVjSEszUTcxeFozYllZR19JSXp4b3M?oc=5"
-  },
-  {
-   "titulo": "Secuestro de adolescente en Ocaña enciende alarmas",
-   "fuente": "Estrella Digital Colombia",
    "fecha": "26 dic",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd09XTUlSZWs0ZzFMWDFyZDMzZTY5WTY2Ulc1eFVaVTRQTWJ5WEZmZGM4RHRCS2tUQ1I0eHBkRFZZQlh0eHRnMkxQSElXMFNaRHVXa0lSMm90Nk1lRXlmRFdHSHFWVlRROTJINGVBekdqT2JUdy1R?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenV2VWlLVDJ1M2VfTEwyU1hlbzFiOWxhVXhZdUZDZktHQ0s4UXFWQ0lPbUEtRjk0MS15QVRINEU4ektqNXBJSWN0S1JaRjhtdkhNZ2V6cWFnUll2c1JIYlBTQjFLTUt0Y1h0a3Zhc09zcnVrMm1taWZaNDh2dnc2MHFhY0tCVnN1VGdBRE5ENVVvOTZHN01STEVBZHdrMjNVS3NyQkJVQ0RSeHZwbVBoaWo4cnhLa1hKZm5vLUdXRnRUZV9KX0dmVjk1NzFLX2hGZnA3Slc2ZEFUWWJDbXZ5RNIB-wFBVV95cUxNRV9ydGh2YmV1ZGVadG9fdzlmSlRQM1E2WnpSaVRGcm52Y2Y4X3RscnBJMHRjaEoxU0VpdE15QWY4TXQ2TUNJanRhY2JmOHoyQ0o1ZURjQVk5N0tCS0QtZXhPc05SQ0VxNU1xQS14SmZmMkxRQzhudkF3SFp0cDFySXdrQ1ZNa2VDUmRCakJqSEM0TGFzSk9YTnE0Z1dQQnZ0MzRIMGxDc25PNF9RSDJJajZYOEVUOVN3VWc3Mm5ILTZfOGJWVDBqd0twaFc3ZHR4dDZpcldtQjVTdUNNc25FR3BGZHNBVlBENTBPUmZHVFZoTXB3SzlQZ0t0Zw?oc=5"
   }
  ],
  "noticias_mundo": [
   {
-   "titulo": "TSi Plans to Acquire Netherlands-Based Security Provider SIGemea",
+   "titulo": "How AI and Washington Are Shaping the 2027 Security Landscape",
    "fuente": "Security Info Watch",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdTJfcEZVNVd5VS1LYWtvX1Uxd3dqek1idFlqam1vcFVRVVFucGpEcVdwRjJfNzlpbEQ0Q29jS2hoT2VhdkFyQVEzLVJvT01Ub2tMdGRPVUdsaExRYV9ybTNrNy1id1k1VFpWYk8wdXpvSG1BUENvR0podi1wNGp2MEVfZEx3aXQweUFIOVBpQnVuMWtNS25jMnc2ZmdFbmpQZzVRUDRLNVRQNUJWSWhwWDVGUDJYQ2ZOaVhVcFdBMV8xekxLT0tqSks0c3dyVlN2VzRUeTBJa2M?oc=5"
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHFERlZjbzVSbWtxNXJkVnUyLXZXb2RNdENPaHlVbzF3eU5PMkN1Z2g4Xzh5c2hOSGk2T2cwdXFwQTRHd2FkS09LelN3T1c5alNoa21hemxaZ29jNjNmNGFLVnVaaVZTcG5kY0RUeU5xOFVjTjBoejM3NUZaY1FVTUxjTlg5NVJURzhqbmc5TE9kbDgzZ2ZOOEthZElBdUlMVThEU2lSenpYTnI0ejdRM0dMZXRpM1k3ZlVTd1luQ050eGFfaDhxdDBOMTc?oc=5"
   },
   {
-   "titulo": "Video surveillance helps nab burglary suspect",
-   "fuente": "Mid Hudson News",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHlZZEw2TnNkZzZJTXdMSTk1QTN2X3h4TnZ6WGU0ZHM4OVVCR3NMOXVyOUk4c0ZIYkhBTmV5Q21uaHdOaktRT2YxTHV3ZkVCME1fUVRNbmVfTVpySjAzMHpISnJIaUozYm5XejRLODhzMDVaYlE0UUJOTUZPSnVYaWphQUNwa0lEUElv?oc=5"
+   "titulo": "20 Common and Serious Security Blunders",
+   "fuente": "Security Magazine",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1FzOVJHTDJ6aUNhR1puUXNfWWlnWVRtZC1OQ3ZFcGcyRzVWeXNxNFZkZ1JrWWpMdm9qeUhidHZ5MGtUdUZ6NXg0V3QxQlRMOGJmYXdYUUJ4TzlTN2kzWWJWWE9DajNxS2w0S3NTNXJqUDJULTNFbkhhYThEakJjRGFCbU5jNUJfZ2YxcTVZdERtQ2ZHUVp0VEhvdkNadl9xOG9UXzVEcWtpMk0?oc=5"
   },
   {
-   "titulo": "An Austrian couple installed five security cameras to record a neighbour's alleged threats, but…",
-   "fuente": "The Times of India",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOSFRhQWVNT0tQeW42WUJGUDZyTE5JRV80UWZWem1kVWxVMU0zb2VCMXhwT0dtaURqODRqWUhwZ3V1ekROdVpBRDkzYURkN3NKWkg0OXVaUzVRRnBMQk5FV3JTM2hrMk8wbFRGYWNBeDZiTVlvVUdtVzkxbERBMUJSUkppMkxEWFlVc0ktOHVQaXh5Y1JsdWJtNVRMaWpnOXRtODI2X1BJUjc4QllMdWZyOGwzMFFfeTVNTHhvaGFieE9OOU13eWFYYjBRZDFrSnhya3lVWF9wVDVQUGFkOTJFMjNLQkQ5V0NHckhUZWQ3bGdySDJ4UmNBQlRsYVdHaGFWSFFGdmllRlpXMEFmdHV0UW5nb1FmYkc5eDdVVnRxWDBnclNkY0NtdTJvTDVfM2hnU0lBN0hGNS15dlFuYU5pZVdYTUxRNlNWbXNSc2x6OF8xRXR6ZzR0bE9fZk9kUG4tWkpvMkNCQ3NhMk1LVUVjZVFueG1xeU5SUmlUOXRkLXR3d21zazlrdm42cXdKVS1XdUJaOWdueEtGazVYUzdwdWJVQlJLQmJQbXFUM29pMUc3LUJiNEVoRWpZZnVOTFZZ0gHGA0FVX3lxTE5FUHRnd2JrLWwwNzdSUW5nelo3SlM3a0JmZ3dLaHgxOHZ1REp4Nk9rd0R0R1UyT3gxdEcxTFUxeFl5ZWh0RXlkdTZKd2Z3UTY2N0NyQ3BSUlUyUXpTekxVc0FJeWlpU2ptZmsxWkViNUtDR2toSFZIbFhydGpvYkFkMDBneG41YUt4VlFjYnpUXzloRklFMkRCaVRXV1JvQThxbEdUOUh1emIxVjBra0JwZ25NWkFMVHBqdkVGel95eTdzbmxMSUVwY29XTWJ2VlRGN255NFFRckl0V0pqNFVaV1o3VDFyaWxwN0lLbTZlZmUzYTlfNGJwc3F6VDZjVGdzcDBlSG5xUkhhSTFMQ05tM3R0YlJmZHhvelpCTUl4Sl93VmRXYU5TZE9vZlo0WG9zZkFET05uQmdZRXBUcThmREo1YlNscTRQNEhtYUs1a0gtYlJxdXB0S0ItU3ZNc0Jzdjh6U0dQdHdiVEpfaldha0V5WEFPaUtwY3VJU2k0akY0b3U1UTZDM201djhTdDV2bFBzemhGNld6N1huVXdaUGlXa3FUWHZpNzBVd3Q1NXRLSFU4V3Q3Ul9wamFpQV9KbmdZZVE?oc=5"
+   "titulo": "Barcelona receives authorization for 277 cameras and expects to reach 554 this term",
+   "fuente": "Demócrata",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3FDeEFIYXo4RVZUelU5RlI2OEwxTnliRmhOSVpzSHlUaU1YMHdfWlp6UHJWUnFIX1poSHpQeHZPS05aLTVXTjNjZWFBcWE5WnNjTXNVeWVFSTMzckdVTmF6TDFaQ05KTEZ3QlV1bjdVRGNrc2hDTHdlYTJaaVR0ekFzU0pSYWY5Rm95TzlBaXpaMngtQ2loQkJQUXNzQUhZZG5MMWZNX2JmeHlpc2k2WEhLS1FXY01zRmVDZWNkWlczSk1OVFHSAcsBQVVfeXFMTWZwVHV4MXNwbE9xVUpLTDdMNUJVaTdla1lSOGYydGd3N3BwakdtSXRrYmlORWEzV1FJOGZHVURBMzByWHUtOG5ILXJnQjMyVXhTOURVVk51TmVBSVllWl9sTmd5TlBxQTlvaW5ZRlpXaE10S1Ayd0lvVmZ1c1JPbmhfVmI1YXF4by1YV2ZPOWUybFQwT2VlSzM0TXl5a09VVHAzUjJVVXBoZWxzempkZTM2enZVQnMyOExpbmxlcmRmMmM5MVZZSWNHRXM?oc=5"
   },
   {
-   "titulo": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in…",
-   "fuente": "No Film School",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92SnYtOXhGNWlFV01HdDRyTTcwZFpQOFpqTzZXYUNiOUdXYjR6Xzc0QWdSNG5lUV9tcjJSV1h2V2JCd1NIQkdJUzVUcjBUcXNtZ1YwMG1jTU9IbkZLVFJN?oc=5"
+   "titulo": "How Banks Can Separate Genuine Claims From First-Party Fraud",
+   "fuente": "Security Magazine",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZHaFlPWGt1c01TbWNBcTU5RHR2NDFfNTNyZTRHTlU0ekRETEQzNlBUWXRPTWlDdUVOMF91Q3Y1WmtzYXk3Z29iOGNrN2pfOGJnV2x1Wk1Vek8xOEZNSXhDWGRyZmlkWFpCTUZlLTZYZDJZZzB5MEZlMVJISWlKTjJxakVEazdNc1lORnR4Rk1nSDFUb0J3ZEdLY2JNNkR6Z1l6bk5FUnFyclhFeVE?oc=5"
   },
   {
-   "titulo": "Drift Net - AI School Security Systems",
-   "fuente": "yespress.io",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAxdlc5U2xGNm1PcUF5N01zLWNkQUl5ek9FUWpIWlVCOEhFdXptTDdPWnpnUlUwUjVDUExRSExxS0MtdTg?oc=5"
+   "titulo": "Counter-Drone Market Expected to Reach $55.25 Billion by 2034",
+   "fuente": "Envanter Medya",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tOTJJLXJJOGFEOFJuNDRZWW5pa3ZVUUlneU5DYVNJV2RvTXlCcW9GTzlTanBSQ0VlYzlELVZtb3J1RDJIQVNoY1hrZEdUVmQ5QS1sR1JkZ2l1VVZUX3JsYW9maE1zd2dtRWZJb0NwNzVtYmJk?oc=5"
   },
   {
-   "titulo": "Suprema brings iBeta Level 2-compliant face biometrics to new access control devices",
-   "fuente": "Biometric Update",
-   "fecha": "28 dic",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWDdXZXRlbEVIanV2dFR3enoxRi1UUUFlRFlCOHdMVk1hU3VsdzdPWHEtUmdzY0NwUjR6ZG1iLTVNeXhhN0liTUZkSXBrcEZWbloxX1V1NWJtWWNEVl91cGNKZWo3WWtDUGhNVmR2eVc4RGdVNWl2V0NxdDEyOUdod3Fpb0FwcXBaX2lhWEVIVzVpOE1ZSDZwYmFhZEY2T1pLM2Y0eGY4UWROZC1JaVN2SEx3U0pyRTRHT2toTzVDcUU?oc=5"
+   "titulo": "AI and video surveillance help improve public and industrial safety in Kazakhstan",
+   "fuente": "Trend News Agency",
+   "fecha": "29 dic",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFTkxPeW9zV1lCWUdWUEFWUURNX3R3VndNc2lKYXJwVHNYb0dDSG1oLWtRa0ZEcEZFa09YSjM5ei1HdnNXTWpCYmJkRTVhX2lGTzBVZ01la293dEh2WTh3?oc=5"
   }
  ],
- "actualizado": "lunes 28 de diciembre, 15:57"
+ "actualizado": "martes 29 de diciembre, 13:10"
 }
