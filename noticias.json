@@ -1,73 +1,49 @@
 {
  "noticias_co": [
   {
-   "titulo": "Presidente de Colombia frena compra de equipos antidrones y luego atacan batallón en Pamplona",
-   "fuente": "A tiempo noticias Puebla",
-   "fecha": "01 ene",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbHBRSG9jdEhfV0paUURHdlFWQTEyaFZqdGs3Vm9Nc1BqYUx3TTBrTWEzSDhWbnRBYVp4Uy13X2pnbFJqR2N4UnVCX3dGTWlQS3o3UVYzaEswc3c5SXFIdXBEc1JPcnY1Y3ByZUo4dFJaNEpGTEhDa1V6UkdJSkw4T0lNMU1qVjRaVW5ZUlRvb3FoYnhZWG9OM3FfdjZsRTNfR0JrX3A3dDZmT1h2c0pJSl9CRGhaOWkwXy1sZFVQVGM4akQ0eVRVSjhKd2ptLVFp?oc=5"
-  },
-  {
-   "titulo": "Bucaramanga moderniza sus cámaras de seguridad tras 10 años sin inversión y se golpearon…",
-   "fuente": "El Tiempo",
-   "fecha": "31 dic",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQa1FZYXhrXy1QczI0QzM0NUxoYWI5dGJlc0pzRElDMDZLVDBrTGlNUk9BeU9NZERGZC16OGc0ZE9QUHJ3cF9UUUVYUUUyY01uajU3UEN2ZkM1SU55MHJOMWdBd1dyRlU0M3pFaWFkbllubUdNVUtWZW1MWldYNkd6TUZkTVJwMmpja1ZqSXBhY3ItR1Y0dkJQLUVPWnhYYVVvdjFLLWZ0UFFXUmdpWUFWZEtwZ280dEpSLXhpN0JxOUdVR3hJMjVRNWQ4SDVab1NFUVc1b2RtaC1ieHJCYXotX0tDOXNxLUZZdE1mdnZJa2V6eEpZeGZzN0JVVUZVLWo4TWhtRld3SFRkaFN0dzBRWUc4Sjk1b005dHQ1dkRB0gGjAkFVX3lxTE1tX1JqRld5RThkR1ZuVkI5cE4tN2NHRV9CWDl1SXFwejNRS0xQNmcxQWVTM01JRmljbEVOcERjN2stel9vSm51MFFockZxR19kXzJMZngyWjdvSVBnQVhRT2YyczctQVZsRjJ4cFlRRHZXN0thbTZlNFVualR1UzdYOHdWbUxMU2RBTmZ1RzgzTnlISG9mQm1GQldXQmVVQkNvczdjYkttbVZJTWdvVzJyWmN5VlJDUzJFV0U3V0wwQ3BTSHpHeXZmQzRBZzZ5eTZmaEFCNjFQeGdFa09pajQ4b3FNQTVndVFFRHB6b1FJQmlBaE1IOUM5SDIxTTdWU2RRVFRENlpMR2RkWG1LdHU4QzhnNTM5MWtnam81WWFNSEU2bw?oc=5"
-  },
-  {
-   "titulo": "¿Qué está pasando con la contratación para sistema antidrones en Colombia? Análisis de experto",
-   "fuente": "Caracol Radio",
-   "fecha": "29 dic",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQkJ6Z0tCSEM3V001S2R4NWZDZERQVV9mZDFXWUQ0Ylh3VS1RVk50YlpPRlp6SFB2YTlJbHBSY0dyWG1ManozbHJSazJQaFc5MDE4QkpXdHd0OUhtMG5SaXNjcWVYVldmMElqU0RDRVlQUWhCMmd5d2ZOaVpOTkN6RW5KSUMyRnFkTEdWbmNUdzNVdFhtUzZFSTlScWQ4SjhSNkVLak81MHM2UGVnTUZOU0xEOTYzUzlZOHJQZl93RHAzY3l1RkHSAdoBQVVfeXFMTXBtTnk1OVlJWnlJQ1hMak1aV3d5ZkJEZW5EcUtVVE9MYzcwZU5seEhLS21laUVGX2oyVlZITEd4M0ZMc0RmVExDZlQ5cVB5ZzkwTWdXSXVwb3pTSVNRTEFoc3dGTzliay1XWnZHT3hZZGl5UEdrd1JfNGlTZFlfODJUcjFuenFOenNfZkdQY3Jrd0dWcU9WMzRiRlpGOHNJb2tOc21TQksxbk5oMmFCb2FJUVNxTkdGczc1TXRTeWQ2b3JYU19lMmw0WjlVajRSWVViRGpjVE5ON2c?oc=5"
-  },
-  {
-   "titulo": "La voz, el secreto para democratizar la biometría",
-   "fuente": "Caracol Radio",
-   "fecha": "29 dic",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUJ3bzVSclZHVHRxMkp6U3FHNXYtTGVzTFRJVjNQQ2gtU3FhZjdfMGhOYjlzV2dzNDNzTkVNTU9XQVQzb0k4ckxtZmsxUXFoSlFjdFJONkR5OW8zWWgweFVPYVgxYXczdjNna0xodTJZRGRWbURoa1JNaXBhSUlvZF9SSkxoUExkX0kw0gGfAUFVX3lxTFBCeDRDUzRFQjdpZ1o1ZkQ1eTJ2RzNZZmRTai1ab3Z6dVlNMHhEZ0NUS19wOWRGV3JGWkc2RnBsdTdRZ3V5a2MwcFhGS29nSV9fOHppNm5DSjV0TVhTZ2dDdm9iaDVVS1JoS1RnZFpKUU9OdUNFNXFTNUpsM1BsZTJ4akNCUDN5OFl5RkdLSWlBNnNVOHAxb3kyblZSZU40dw?oc=5"
-  },
-  {
-   "titulo": "Cámaras de seguridad en Usaquén: vecinos refuerzan la vigilancia contra la delincuencia",
-   "fuente": "City Tv",
-   "fecha": "26 dic",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOURKdnBIbjZ5UWdZUlZVN2s4US1QbjhUcldCbDZaVURab0ptVGRkbHRDd3VWU3Y5QjBfMjloYWpTNnkwUEVzZlBjSy15WFM0Y0tlOEVkTmlrS1lTYnA3WVhsU01NdzNjM1VlR25IMUJfTWJZOXRzNFVhcHROUF9YbHJIbGd3MkdIbHRSOTU2anQ4UkloVkxvaHdNOTdaUUQwWDdHNUdiOEVnOUUzNjRGQXp4X2JoUnlNTEJUaU9QalpLaHpCSVFVcnFQSFgwQWEyc2o4aDRpX1R1NTZjeGpxMDRlaG1IcktuUGc?oc=5"
+   "titulo": "El sistema de alarmas comunitarias de Cartagena evoluciona: esta es la nueva app con…",
+   "fuente": "Revista Semana",
+   "fecha": "30 dic",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMXZLSW5WYUkwandpeWs3X05vbzNCMlhQWFVUdk9DaU9idG1GV1RJcVJlc2ZxY1RsdlNONnZ1NXdHalR6ZThpa2luTDBpNHBJZ05QSDhSRy15dTZlR25Xb2JWNFRFMnl1TEc0R0NreXZQajJjVnNwcndoZ0c3V1lfOTR4Z3R3bWtmeFc0U2l3ZHN2TzdwVjRYNDF6NWdRcnVGcGRuY1pJV2NwS0Z6UE5RbTh1RzU0bGlTYm43RFY3WEk4bEdUdjExTEx0aURZcHAyU1RueHVMUDdYekZseE9uaEM2TXZEX3FkUlVCSHg5U3VjdFYzTkIxX2psV3VOTXFWdU1TUW9XS3o1dWvSAZACQVVfeXFMUGpaQVlxeW8xUWNLZjl2b0huVGlmaFZNYjRQUWVCU3VLSGRnbWpXQzlCS2NLSkxBaG5FMDZWaXlSMlAwOE5BUXdDbVhZOHdsSW1rc3F2V0tUWmozc1RHcWM0YzF4QjJ2dlZ3R3hhaDJHcHQwc3lJS2xNLUE2YkxoLTRUV2hoRWYwRVVDTWc5S1VLX3pweXczNWttc1QzLW9keDFxNmE0TXFuRGt2eVdLN0lydVRyd3VIeVdOQzhfZWNVd0VrUjhkbDhBZ3AtQVBnRnhYWEFrakU2RFpaVF9TYk9QZ1BmY29QeEZSRVl2alhFTFNkRHhWVkdOcGNEdk1wWThObVZyQ0JRcUM3SnZvODE?oc=5"
   }
  ],
  "noticias_mundo": [
   {
-   "titulo": "How Much Damage Can Your AI Agents Do?",
-   "fuente": "Security Magazine",
+   "titulo": "South Korean industry and military experts discuss hard-kill counter-drone deployment",
+   "fuente": "Unmanned airspace",
    "fecha": "01 ene",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXliWVRGN3ZESHZsTUR2S2tBc3BJV2tDMWVKb01EYmxyVzZydEF3RG1nRUR4ZHNQUTBxWmxSOHdVZEVVWGlwbzZZWnNIbzBSdHFjU19uR1VLYmtzamtHRXV4UWc4RnphUGtyUTNuWkVOanJCbXIwRTU5b1psaEtyTzRfSWdFMVNDVTgtZUZiUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFFta2NMNTQwSlJxQnpHWnBxODlxTDllOXRYdTZZY2pCalVlVktiWElvRkdwQXliSzhFU2tnbDlZUjljVVd6RkZmdFJJVjluVmR3MlRtVE5KSHJ5TU85YUFqWmFyMUY4MkdEV19ERGZlWDFFSnFoZEZOMDVfS2pmM0ZEZnB2X3lwVU5nTDRtWTNlNjJSZDgwRUw2X0NYNkc2UVBFTTJIa0N0UmpkaDgyUVViQnl5bzJoZ2R6Rk92SkZrYnhnS2hoYUhxcENrUjU3RndnOTBFU1NKNVJnRm1PbnByLXc0dUJD?oc=5"
   },
   {
-   "titulo": "Revisiting 2026 Coverage of Video Surveillance and Beyond",
-   "fuente": "Security Info Watch",
+   "titulo": "Fibre Optic Connectivity Arrives at Teide National Park: A Network for Access Control and…",
+   "fuente": "Tenerife Weekly News",
+   "fecha": "01 ene",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMmszVFBjTklDMEhhcnBvZDZmSHhOd2tnVjhWNnhnQkpYbmVhMnl3TXhhdmxvLTJUQU1hb1d6dEtZbnBZU054eWljbFpqUHY3TzRRU2xudkVvRUJBWGlxUGh1cnR0ZHVjMkJnbVZIdENidmFuMF9KU21fYnZ2MlNDZk1OV01yTzhIdHdPZFVvTmNyc3JFNFlBOXhNNDFTRDc4YUNMUmNhUlhneF9ObndBLXlQTm5mcXpMLVFndEpzbldzTVVKYmtYSkxNdjhQTnZ4WGlremVzQ0M1cFI2eWpRcUltbUFDaE5DZUZZ?oc=5"
+  },
+  {
+   "titulo": "Kazakhstan to connect private CCTV to security service system from January 3",
+   "fuente": "DKNews.kz",
+   "fecha": "01 ene",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc3NycEpBMGRXcFdfNmpMSGNtR2huNlpXWVF0TVJYc2VrQ3hsYUNDUTNMQkRBWFlmVUNlNThMOTZldWVvWWE3X1kxemxIZHJ2VUVEdDk5QUQ1MDFXOVI4cndULVhqWTRtQ0NlN0w4OXg2NmhVSE9KNHF6bThfWG54NEhrX1JReGtKSGNVWHYxZl9ja3pSNWl5WFln?oc=5"
+  },
+  {
+   "titulo": "Zen Technologies Launches AI Anti-Drone System and Six New Products",
+   "fuente": "scanx.trade",
+   "fecha": "01 ene",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbGY1X1dia1lhRGpMazVSNDB5WkRnTEhsYlVoZy02MmZGMHZwSHRqTG9IUG5XbHFNTl9tenpIOENuU2JXeFVRazRvQ1dJTENITThobGpkaHF1VHZRYnFLVEpOcllmYi02bEJtazJuaFMteVZkYi1ZanBLQi1hQXJmTThfRmFjRjA1d0tRRmY0bTFkc3R2NDhxRVRzVktrQVk3YWUzRDg2ck9pNjRScldWRTVPZGY0Uk1fTldsd0FSX2lUemJLZlNIN2lXVi1NbTMzR0EwNThCdXhtdVhNSHluSUViV0ZHcW9HRzItR3hROXFfRk1tZVg5WUh1ckJoTTVBYTFVU3JLbw?oc=5"
+  },
+  {
+   "titulo": "SureView Systems - Physical Security Operations Software",
+   "fuente": "yespress.io",
+   "fecha": "01 ene",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1yYjlVbmFTMnVjQnZxMDZGUW02ZU4xWkpGS2M1RU9RSVRZZzBtRlBfaHh4UmlQaW81SXRWMl9ac3lZZw?oc=5"
+  },
+  {
+   "titulo": "Delayed Dedrone Revenue Might Change The Case For Investing In Axon Enterprise Stock (AXON)",
+   "fuente": "Webull",
    "fecha": "31 dic",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjVBRGM0VzU0TllfWXVNVWdIVkxfLVY4Nkx5VmRRcVZNeEpWQ3pvMTJ1dmp2R01TVXNnXzRyRGQ5UTNMUWd6UXNJaUFYQ3ItTFRzV1oxWWgxbG0zdG5DLWw5MU95eUc1azY1UkxjTzM0bkRtZ24tRmtSZFJubXZjdFJFU1dUQnp2Yl9vbkNqR2xiYlBBbDdPNGRfTC1YYlBJeWZ6Y3dYT0JjcHRwazkzUDBKVnRVbF95NFZ2UG9JV1lrdXRwLWc?oc=5"
-  },
-  {
-   "titulo": "SlowMist: ARESHIELD Attacked After Access-Control Flaw Puts User-Approved Funds at Risk",
-   "fuente": "TradingView",
-   "fecha": "31 dic",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS0JZczEyYm5BZ281LXZWV1hRRUxyWVdpbmFCZ3hUVVVhUGR4N0Jjc0NocEYzWWpnZkQ4QWZhLTd1djktcE9HTGowdEZJZkhwNzRhR29wdVRidkFHZlJUbW9sdkUwY3RET3dFQXpzY1k0NE1kLWpEbE94SDR1dWZ2XzBETjhqTy10RmNVeGtjdjd0YzlMRWZuUWRsSHFTT3U3MEVFRkFvQmM5NTVkaHdXRDJVX3RwNVRHbHc2V1BRNWRxS0tnZjJmV01qeU5weExHYjZNSWdHeDhTaG9DY3B4VFZlZw?oc=5"
-  },
-  {
-   "titulo": "The Municipality installed a video surveillance dome at Gruta de Lourdes",
-   "fuente": "Municipalidad de Concordia",
-   "fecha": "30 dic",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVEZUVTUyejRyS0QxUzJKMDlIUTl0dUZXSGctUGFYVUxCR3hmYUNIRDQtcHNJR1dvVlZTY0h0RXF6RklNMWMtOEFRVklLUGpQWnpuUEV5cWZSYjh4YTE3R181VEFhWnBGX3FPbE1iZHN6S1lxUXJoc1VSeXNoMzZFNlhUVUs5U1FVcldUQjBtSDRoMkRkcHRkUlU0cEUwZ3M1NDFpbE81SGpjUV9DVmRkanVOdmM?oc=5"
-  },
-  {
-   "titulo": "MoD funds maritime EW counter-drone system to protect UK infrastructure",
-   "fuente": "Navy Lookout",
-   "fecha": "30 dic",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmZJWkpCWE5HUGVfREtjNWZET01Hbnc5ZFBTRTJrYnhjME1YQmplbE5vQUtaNmhUMGpOR1RXNFUxQzhOb2xwOTd2OGxaWG5ULTFqSDZldzF6UC15Ml9hTEJuTFJGeVRDWWRMNE9Vd1JFV19TbDg5RzhXSUFRdEUzYUc5azZiaXJ6OHF1YkRvSjZXYzI1SjRFQ3p5dWoyZy1sT3c?oc=5"
-  },
-  {
-   "titulo": "Your Breach Statement Is Now Source Material",
-   "fuente": "Security Magazine",
-   "fecha": "30 dic",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWnFLRUlUSlRwREYtOC1wUEE2UEdEYTJBbXhRdGVzdmxmbEpucUVxMndzNlR3TU1uR0ctczNTLTYwZ2wwb3pRajhndXJRenZXRmpHb2F1M3NIRlBFbTdxUm9lS1ROajdUd3llSXhkZmlGT3FpZEVlQTdwb09xR2dINDlabGhKTzBxUjNJMUI4bm5nT3BlYzh2aA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01eUtZYWlZR0x6VEVoZnZ5RldRY3FkbFNMdXQ4cmExMEJRbXJKMlFOTXNZQmFPZkNTSVBwT2dIbXE0WXNPWlNhWHBibFVmUHJuU2lLSU1rbUo?oc=5"
   }
  ],
- "actualizado": "viernes 1 de enero, 13:21"
+ "actualizado": "sábado 2 de enero, 11:58"
 }
